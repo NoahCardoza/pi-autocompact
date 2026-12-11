@@ -1,0 +1,9 @@
+{
+  "name": "pi-autocompact",
+  "version": "0.1.0",
+  "description": "Pi extension: /autocompact <size> sets where auto-compaction starts (e.g. 50k) without opening settings.",
+  "keywords": ["pi-package", "pi", "pi-coding-agent", "extension", "compaction"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/NoahCardoza/pi-autocompact.git" },
+  "pi": { "extensions": ["./extensions"] }
+}
